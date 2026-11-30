@@ -1,3 +1,5 @@
+import './snake.js';
+
 import { startTag } from './tag.js';
 import { startConnect, startLights } from './boards.js';
 import { startCanvasGame } from './canvas-games.js';
